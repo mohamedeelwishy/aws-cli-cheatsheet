@@ -1,9 +1,5 @@
-ن# AWS CLI v2 — The Complete DevOps & Exam Cheatsheet
-
-> **The unofficial, production-ready AWS CLI v2 reference.** Covers the entire 6-module AWS Skill Builder curriculum alongside real-world DevOps, Kubernetes (EKS), Networking (VPC/ALB), Observability (CloudWatch), and CI/CD workflows.
-
-| Domains: `11` | Workflows: `100+` | Core Stack: `IAM, EC2, S3, VPC, ELBv2, ECR, EKS, ECS, RDS, Logs, SSM, STS` | Global Flags: `--profile` \| `--region` \| `--output` \| `--query` \| `--debug` |
-| :--- | :--- | :--- | :--- |
+# AWS CLI v2 — The Complete DevOps & Exam Cheatsheet
+#The unofficial, production-ready AWS CLI v2 reference
 
 ---
 
