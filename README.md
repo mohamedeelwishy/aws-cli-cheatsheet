@@ -1,5 +1,5 @@
-# AWS CLI v2 — The Complete DevOps & Exam Cheatsheet
-#The unofficial, production-ready AWS CLI v2 reference
+# AWS CLI v2 — Cheatsheet
+>The unofficial, production-ready AWS CLI v2 reference
 
 ---
 
