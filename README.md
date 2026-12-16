@@ -19,34 +19,7 @@
 
 ---
 
-## 1. Core Mental Models
-
-### Configuration Precedence (Highest → Lowest)
-AWS CLI resolves **each setting independently** (per-setting basis, not as a single profile block):
-1. **Command-line options** (Highest): `--region`, `--profile`, `--output`, `--endpoint-url`
-2. **Environment variables**: `AWS_PROFILE`, `AWS_REGION`, `AWS_DEFAULT_REGION`, `AWS_ACCESS_KEY_ID`, `AWS_ENDPOINT_URL`
-3. **CLI configuration & credentials files** (Lowest): `~/.aws/credentials` and `~/.aws/config`
-
-> **Production Trap:** Passing `--profile prod` selects the credentials block from `~/.aws/config`, but if `AWS_REGION=eu-west-1` is exported in your shell, it **still overrides** `region = us-east-1` inside `[profile prod]`.
-
-### AWS CLI Exit Codes (`$?`)
-| Exit Code | Meaning | Common Cause |
-| :--- | :--- | :--- |
-| **`0`** | Success | Command succeeded with no errors. |
-| **`1`** | Generic error | Limited to specific S3 transfer failures or local script exits. |
-| **`2`** | Parse / Syntax error | Invalid flag name, missing required parameter, or bad CLI syntax. |
-| **`130`** | Interrupted | Process terminated manually via `Ctrl+C` (`SIGINT`). |
-| **`255`** | General / AWS API error | Service error (`AccessDenied`, `InvalidInstanceID.NotFound`, throttling, expired token, clock skew). |
-
-### Help Synopsis Notation
-* `[ --param <value> ]` → **Optional** parameter
-* `<value>` → **Required** value you must supply
-* `--dry-run | --no-dry-run` → **Mutually exclusive** choices (pick one)
-* `<value>...` → Accepts **multiple** space-separated values
-
----
-
-## 2. Configuration, Identity & Precedence
+## 1. Configuration, Identity & Precedence
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -65,7 +38,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 3. Syntax, Parameters, Output Formats & Help System
+## 2. Syntax, Parameters, Output Formats & Help System
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -87,7 +60,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 4. Filtering, JMESPath, `jq` & Pagination
+## 3. Filtering, JMESPath, `jq` & Pagination
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -106,7 +79,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 5. Compute — Amazon EC2 & EBS
+## 4. Compute — Amazon EC2 & EBS
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -121,7 +94,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 6. Identity & Security — AWS IAM & Access Analyzer
+## 5. Identity & Security — AWS IAM & Access Analyzer
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -138,7 +111,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 7. Storage — Amazon S3 (`s3` & `s3api`)
+## 6. Storage — Amazon S3 (`s3` & `s3api`)
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -157,7 +130,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 8. Networking & Load Balancing — VPC & ELBv2
+## 7. Networking & Load Balancing — VPC & ELBv2
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -171,7 +144,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 9. Containers & Kubernetes — ECR, EKS & ECS
+## 8. Containers & Kubernetes — ECR, EKS & ECS
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -186,7 +159,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 10. Observability & Databases — CloudWatch Logs & RDS
+## 9. Observability & Databases — CloudWatch Logs & RDS
 
 | Category | Task / Scenario | AWS CLI Command | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -198,7 +171,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 11. Shell Scripting, Automation & Error Handling
+## 10. Shell Scripting, Automation & Error Handling
 
 | Category | Task / Scenario | AWS CLI Command / Pattern | Quick Notes |
 | :--- | :--- | :--- | :--- |
@@ -216,7 +189,7 @@ AWS CLI resolves **each setting independently** (per-setting basis, not as a sin
 
 ---
 
-## 12. CI/CD Pipelines, Multi-Account & Security Best Practices
+## 11. CI/CD Pipelines, Multi-Account & Security Best Practices
 
 | Category | Task / Scenario | AWS CLI Command / Pattern | Quick Notes |
 | :--- | :--- | :--- | :--- |
