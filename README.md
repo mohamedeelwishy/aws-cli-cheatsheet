@@ -4,18 +4,17 @@
 ---
 
 ## Table of Contents
-1. [Core Mental Models (Precedence, Exit Codes & Synopsis)](#1-core-mental-models)
-2. [Configuration, Identity & Precedence](#2-configuration-identity--precedence)
-3. [Syntax, Parameters, Output Formats & Help System](#3-syntax-parameters-output-formats--help-system)
-4. [Filtering, JMESPath, `jq` & Pagination](#4-filtering-jmespath-jq--pagination)
-5. [Compute — Amazon EC2 & EBS](#5-compute--amazon-ec2--ebs)
-6. [Identity & Security — AWS IAM & Access Analyzer](#6-identity--security--aws-iam--access-analyzer)
-7. [Storage — Amazon S3 (`s3` & `s3api`)](#7-storage--amazon-s3-s3--s3api)
-8. [Networking & Load Balancing — VPC & ELBv2](#8-networking--load-balancing--vpc--elbv2)
-9. [Containers & Kubernetes — ECR, EKS & ECS](#9-containers--kubernetes--ecr-eks--ecs)
-10. [Observability & Databases — CloudWatch Logs & RDS](#10-observability--databases--cloudwatch-logs--rds)
-11. [Shell Scripting, Automation & Error Handling](#11-shell-scripting-automation--error-handling)
-12. [CI/CD Pipelines, Multi-Account & Security Best Practices](#12-cicd-pipelines-multi-account--security-best-practices)
+1. [Configuration, Identity & Precedence](#2-configuration-identity--precedence)
+2. [Syntax, Parameters, Output Formats & Help System](#3-syntax-parameters-output-formats--help-system)
+3. [Filtering, JMESPath, `jq` & Pagination](#4-filtering-jmespath-jq--pagination)
+4. [Compute — Amazon EC2 & EBS](#5-compute--amazon-ec2--ebs)
+5. [Identity & Security — AWS IAM & Access Analyzer](#6-identity--security--aws-iam--access-analyzer)
+6. [Storage — Amazon S3 (`s3` & `s3api`)](#7-storage--amazon-s3-s3--s3api)
+7. [Networking & Load Balancing — VPC & ELBv2](#8-networking--load-balancing--vpc--elbv2)
+8. [Containers & Kubernetes — ECR, EKS & ECS](#9-containers--kubernetes--ecr-eks--ecs)
+9. [Observability & Databases — CloudWatch Logs & RDS](#10-observability--databases--cloudwatch-logs--rds)
+10. [Shell Scripting, Automation & Error Handling](#11-shell-scripting-automation--error-handling)
+11. [CI/CD Pipelines, Multi-Account & Security Best Practices](#12-cicd-pipelines-multi-account--security-best-practices)
 
 ---
 
